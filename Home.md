@@ -1,7 +1,7 @@
  ### Representing Numbers and Letters in 7-segment and 16-segment LED display
 - https://www.opledtw.com/blog/7-segment-16-segment-represent-numbers-letters-explained/
 
-![image](https://github.com/user-attachments/assets/367fdc6b-e2d2-4013-b0f8-f5e8ee6e7659)
+![image](https://github.com/user-attachments/assets/16cac45c-754b-49cc-91c5-99b9c19f0195)
 ![image](https://github.com/user-attachments/assets/2ce8847a-da43-4ca0-84e5-d53260942362)
 
 
