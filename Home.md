@@ -2,7 +2,7 @@
 - https://www.opledtw.com/blog/7-segment-16-segment-represent-numbers-letters-explained/
 
 ![image](https://github.com/user-attachments/assets/16cac45c-754b-49cc-91c5-99b9c19f0195)
-![image](https://github.com/user-attachments/assets/2ce8847a-da43-4ca0-84e5-d53260942362)
+![image](https://github.com/user-attachments/assets/1214ba79-47be-4d86-bbe4-722bf90265f6)
 
 
 
